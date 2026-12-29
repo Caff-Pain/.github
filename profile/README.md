@@ -8,7 +8,7 @@
 
 **누가 쓰나요?** 카페 음료를 하루 두 잔 이상 마시는 사람이, 두 번째 잔을 주문하려고 줄을 서 있을 때 엽니다.
 
-![휴대폰을 기울이면 출렁이고, 부었을 때의 높이가 점선으로 먼저 보이고, 하루 목표를 넘으면 넘칩니다](docs/images/cup.png)
+<img width="1920" height="1180" alt="image" src="https://github.com/user-attachments/assets/53067396-3b43-4c82-a012-bb77f34b2497" />
 
 ## 1. 실행 방법
 
@@ -64,13 +64,15 @@ http://localhost:5173 을 엽니다.
 | 하루 목표 안에 드는 음료가 없음 | 오늘 남은 목표 안에 드는 음료가 없어요 | 카페별 음료 보기, 다른 음료 검색 |
 | 검색 결과가 없음 | 맞는 음료가 없어요 | 전체 음료 보기, 없는 음료 알려 주기 |
 
-![새 자료를 받지 못했을 때, 결과가 비었을 때, 찾는 음료가 없을 때의 화면](docs/images/states.png)
+<img width="1920" height="1180" alt="image" src="https://github.com/user-attachments/assets/cd1ffaae-6cce-4695-8965-afa4fa3d4f9b" />
+
 
 ## 4. 화면과 디자인
 
 손으로 그린 구상도를 휴대폰과 컴퓨터로 나눠 옮겼습니다.
 
-![휴대폰: 오늘의 컵, 다음 음료 추천, 부어 보고 추가, 기록](docs/images/mobile.png)
+<img width="1920" height="1180" alt="image" src="https://github.com/user-attachments/assets/299627c4-45de-45d1-b16f-63f7f5522167" />
+
 
 | | 휴대폰 | 컴퓨터 |
 | :--- | :--- | :--- |
